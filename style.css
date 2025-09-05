@@ -114,7 +114,7 @@
 
 .box12 .content {
   background-image: url(/bg_images/himmel.jpeg);
-  background-size: 100%;
+  background-size: cover;
   font-size: 30px;
   font-weight: 1000;
   color: rgb(171, 23, 23);
@@ -123,11 +123,11 @@
 /*-------------------------------boks 13--------------------------------*/
 
 .box13 .content {
-  font-size: 65px;
-  font-weight: 1000;
+  font-size: 4rem;
+  font-weight: bold;
   color: transparent;
   background-image: url(/bg_images/himmel.jpeg);
-  background-size: 100%;
+  background-size: cover;
   background-clip: text;
 }
 
@@ -145,13 +145,14 @@
 
 .box15 .content {
   /*Her indsættes de to baggrunde vha. background separeret af komma - husk at den der skal ligge øverst skal stå først*/
-  background: url(/bg_images/blomst.png), url(/bg_images/Atlas.jpg);
+  background: url(/bg_images/blomst.png),
+    linear-gradient(to right, #feac5e, #c779d0, #4bc0c8);
   /* størrelse på de to baggrunde separeret af komma */
-  background-size: 100%;
+  background-size: 25%, 100%;
   /* skal baggrundsbilledet gentages? */
   background-repeat: no-repeat;
   /* Hvor skal baggrundsbilledet placeres? */
-
+  background-position: right bottom;
   /*Her styles teksten*/
   color: white;
   font-size: 20px;
@@ -202,7 +203,7 @@
   border: 1px dashed magenta;
 
   /*Indsæt blomsten med background-image og background-size*/
-  background-color: rgba(255, 255, 0, 0.5);
+  background-color: rgba(255, 255, 0, 0.4);
   background-image: url("/bg_images/blomst.png");
   background-size: cover;
   /*Baggrundsfarve*/
